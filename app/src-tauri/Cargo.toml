@@ -20,7 +20,7 @@ rc-sync.workspace = true
 tauri = { version = "2", features = ["tray-icon"] }
 tauri-plugin-opener = "2"
 tauri-plugin-dialog = "2"
-notify = "8.2"
+notify = "9.0"
 # Paths without the `\\?\` prefix on Windows.
 dunce = "1"
 serde.workspace = true
